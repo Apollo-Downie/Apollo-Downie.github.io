@@ -1,0 +1,31 @@
+---
+title: "Apollo Downie"
+image: ApolloDownie_Headshot.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links: 
+    - text: Email
+      icon: envelope
+      href: downieapollo@gmail.com
+    - text: Github
+      icon: github
+      href: https://github.com/Apollo-Downie
+---
+
+## Skills:
+1: Leadership
+2: First Aid
+3: Teamwork
+
+## Education:
+1: Student at University of Colorado Denver (3.918 GPA) pursuing a double major in:
+- Data Science
+- Computer Science
+- Minor in Honors and Leadership
+
+2: Eagle Scout
+
+3: Associates of Science from Front Range Community College (4.0 GPA)
+
